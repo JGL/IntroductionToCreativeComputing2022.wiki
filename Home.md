@@ -2,10 +2,6 @@ Welcome to the IntroductionToCreativeComputing2022 wiki!
 
 Here is a list of all the people that participated in this Intensive:
 
-Welcome to the ComputationalThinkingIntensiveSummer2020 wiki!
-
-Here is where everyone can introduce themselves:
-
 Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Joel, he/him
