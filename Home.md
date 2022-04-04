@@ -170,3 +170,13 @@ Eva Lea Irens aka Scratchin Menace
 - Favourite book at the moment? "Master and Margarita" by Mikhail Bulgakov
 - Favourite artist at the moment: @awanqi -I absolutely love their use of colour and light in their pieces
 - Favourite thing to do at the moment: Working on art fundamentals and seeing myself improve bit by bit!:)
+
+Marie-Therese Heublein aka Vulgar Ninja
+- How to you want people to address you? Marie, she/her
+- How are you feeling today? Excited!
+- What course are you doing at UAL? MA Painting: Camberwell
+- What is your Instagram? @marie.t.h
+- Favourite song at the moment? Same Old Ways by Ama Lou
+- Favourite book at the moment? The Alchemist by Paulo Coelho
+- Favourite artist at the moment: Vivian Greven
+- Favourite thing to do at the moment: Taking naps and eating delicious food
