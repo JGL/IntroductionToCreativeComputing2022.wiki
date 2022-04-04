@@ -198,3 +198,184 @@ Atlana Aurora Fortunata Puntigam aka Insane Warrior (had to change from 'violent
 - Favourite book at the moment? Invisible Women by Caroline Criado-Perez - Illuminating, Thinking Fast and Slow by Daniel Kahneman, my Bible 
 - Favourite artist at the moment: Fascinated by Zendaya
 - Favourite thing to do at the moment: Slowly starting to eat solid foods again since my wisdom teeth surgery last week and it feels absolutely amazing
+
+Nadine Mansoor Aftab aka Annoyin Samurai
+
+- How do you want people to address you? Nadine, she/her
+- How are you feeling today? Dreamy and sleepy
+- What course are you doing at UAL? Stage 2 BA (Hons) Graphic Communication Design at Central Saint Martins
+- What is your Instagram? [@nadine.aftab and @soulof.anartist)
+- Favourite song at the moment? [Time by Hans Zimmer]
+- Favourite book at the moment? [Steal Like An Artist by Austin Kleon]
+- Favourite artist at the moment: Es Devlin
+- Favourite thing to do at the moment: Learning how to play a complex song on the keyboard/piano
+
+Li Peng
+
+- How do you want people to address you? Li Peng she/her
+- How are you feeling today? Happy and Excited!
+- What course are you doing at UAL?  On my 7th month of MA Fine Art:painting
+- What is your Instagram? Lip.katie
+- Favourite song at the moment? Vltava
+- Favourite book at the moment? You can heal your life
+- Favourite artist at the moment: Picasso
+- Favourite thing to do at the moment: paintingpaintingpainting
+
+Hyesu Kim aka Irate Artist
+
+- How to you want people to address you? Hyesu, she/her
+- How are you feeling today? Caffeine high
+- What course are you doing at UAL? I'm studying MA Fine Art Drawing at Camberwell.
+- What is your Instagram? [@hyesu_km](https://www.instagram.com/hyesu_km/)
+- Favourite song at the moment? [Carry on_Fun.](https://www.youtube.com/watch?v=q7yCLn-O-Y0&list=RDq7yCLn-O-Y0&start_radio=1)
+- Favourite book at the moment? Creating Ourselves by Emily Butler and Candy Stobs
+- Favourite artist at the moment: Beatrix Potter
+- Favourite thing to do at the moment: binge-watching friends
+
+Sanaa Fatima Asim AKA "Master Dreamer"
+ 
+- How to you want people to address you? Sanaa , She/her
+- How are you feeling today? sleepy but smiling
+- What course are you doing at UAL? I study MA Global Collaborative Design Practice at UAL Camberwell – a new course!
+- What is your Instagram? @glumgrrl (https://www.instagram.com/glumgrrl/)
+- Favourite song at the moment? HONEYMOON by my friend Jo Hill ( pls give it a listen! She just debuted! https://open.spotify.com/track/3pBVQynngYmTMnAsXnFXcF?si=cca18576497548c2)
+- Favourite book at the moment? Radiance by Cat Valente ( think 50s Hollywood but in space + murder mystery)
+- Favourite artist at the moment: Hito Steyerl!
+- Favourite thing to do at the moment: I love love love going bouldering when I can!
+
+Anna aka Lucy Conqueror
+
+- How to you want people to address you? 
+Anna She/Her
+- How are you feeling today? happy and chaotic
+- What course are you doing at UAL? in my 3rd yr  BA Fine Art: Painting with DPS year
+- What is your Instagram? [@anna__sophronia](instagram.com/anna__sophronia)
+- Favourite song at the moment? [Many Times by Dijon]
+- Favourite book at the moment? Norwegian wood by Haruki Murakami
+- Favourite artist at the moment: Helena Almeida 
+- Favourite thing to do at the moment: listening to music with headphones and dancing around the room
+
+Rui Tang aka Vizual Dreamer
+- How to you want people to address you? Trixie (she/her)
+- How are you feeling today? NICE!
+- What course are you doing at UAL? MA Fashion Design Management
+- What is your Instagram? @bea_trixie_tang
+- Favourite song at the moment? I like me better - Lauv
+- Favourite book at the moment? The Book of Changes 
+- Favourite artist at the moment: Lee AM
+- Favourite thing to do at the moment: FOOD and ART and Creativity
+ 
+ Gabba aka 'Annoying Swami'
+ 
+- How do you want people to address you? Gabba she/her
+- How are you feeling today? sleeeeeeeeeeeeepy
+- What course are you doing at UAL? 2nd year of BA Graphic Communication Design!
+- What is your Instagram? @thatsgabba
+- Favourite song at the moment? Romance With a Memory by Oliver Sim
+- Favourite book at the moment? "EVERYTHING IS ILLUMINATED" IS JUST 🤌🤌🤌
+- Favourite artist at the moment: glass animals lol
+- Favourite thing to do at the moment: honestly writing my essay that ive been putting off for 5 months and didn’t submit last month either, its very sexy
+
+Olivia Martha a.k.a Intellectual Contender
+
+How do you want people to address you? Oli (she/her)
+
+- How are you feeling today? Excited!!! 
+- What course are you doing at UAL? I am a first year student in the Fine Art Painting course
+- What is your Instagram? @_moodforart_ (https://www.instagram.com/_moodforart_/?hl=en-gb)
+- Favourite song at the moment? Half A Tab by Odunsi (The Engine)
+- Favourite book at the moment? A Brief History of Time by Stephen Hawking
+- Favourite artist at the moment: Refik Anadol
+- Favourite thing to do at the moment: Going to TkMaxx!!!
+
+Mina Fouladi aka Wicked Samurai
+
+- How to you want people to address you? Mina, she/her
+- How are you feeling today? Sleepy
+- What course are you doing at UAL? MA Fine Art: Painting
+- What is your Instagram? @foulmina
+- Favourite song at the moment? Par 5 by Kitty Craft
+- Favourite book at the moment? City of Lies by Ramita Navai
+- Favourite artist at the moment: Dali
+- Favourite thing to do at the moment: Looking after my tortoises 
+
+Caroline Ashley aka Amateur Commander
+
+- How to you want people to address you? Caroline
+- How are you feeling today? Hungry and slightly confused
+- What course are you doing at UAL? Fine Art Year 3 Chelsea
+- What is your Instagram? @carolineashleystudio (https://www.instagram.com/carolineashleystudio/)
+- Favourite song at the moment? 6 music
+- Favourite book at the moment? The Dispossessed - Ursula K LeGuin
+- Favourite artist at the moment: Alexandra Bircken
+- Favourite thing to do at the moment: Practicing art
+
+Ashley Towey aka Arrogant Observer
+- How to you want people to address you? Ashley, he/him
+- How are you feeling today? Tired but excited.
+- What course are you doing at UAL? I'm studying Graphic Communication Design at CSM, in my 2nd year.
+- What is your Instagram? [@echelon__design](https://www.instagram.com/echelon__design/)
+- Favourite song at the moment? [Raglan Road by The High Kings](https://www.youtube.com/watch?v=IkDL_Db8Jdw)
+- Favourite book at the moment? [DUNE - Children of Dune](https://www.abebooks.co.uk/book-search/title/children-of-dune/author/frank-herbert/)
+- Favourite artist at the moment: Ross Mason
+- Favourite thing to do at the moment: Driving in the car on cruisy roads listening to music. 
+
+Karen Hsu aka Dynamic Observer 
+
+- How to you want people to address you? Karen she/her
+- How are you feeling today? Excited!
+- What course are you doing at UAL? Year 1 Creative Direction for Fashion at LCF
+- What is your Instagram? (@hsu.karen/ @karen.hsu__official)
+- Favourite song at the moment? Heat Waves (Glass Animals)
+- Favourite book at the moment? [The Seven Husbands of Evelyn Hugo, currently still reading that's why lol]
+- Favourite artist at the moment: Wes Anderson (film director)
+- Favourite thing to do at the moment: Crochet in hype park just like an old granny :)
+
+Lauryna Narkevičiūtė aka Annoying Ninja
+- How to you want people to address you? Lauryna, she/her
+- How are you feeling today? Inspired
+- What course are you doing at UAL? MA Fine Art Digital
+- What is your Instagram? https://www.instagram.com/laurynanarkeviciute/
+- Favourite song at the moment? Therapy - Moderat
+- Favourite book at the moment? Too many of them
+- Favourite artist at the moment: UVA
+- Favourite thing to do at the moment: Experimenting and learning!
+
+Ana Grajdeanu Aka Gentleman Assassin (She/Her) and today I am feeling excited but also tired! It's 5 am here (: 
+
+- At UAL, I am doing the BA Virtual Reality course! It's new and my class has only 11 people in it lol. 
+- My instagram is @anabudu__ 
+- I've been following Eurovision for the past 10 years so I've been listening to all the songs this year; My fav so far is Sweden, 'Hold Me Closer'
+- Currently reading, 'Klara and the Sun' by Kazuo Ishiguro
+- I love love love the Weeknd and Tove Lo <3
+- I enjoy crocheting and watching 'Modern Family'
+
+Kim Chin aka Tuff Watcher
+- How to you want people to address you? Kim (she/her)
+- How are you feeling today? Curious and overwhelmed
+- What course are you doing at UAL? MA Culture, Criticism and Curation
+- What is your Instagram? @_kim.chin
+- Favourite song at the moment? Acapulco, dos de la tars by Coopers
+- Favourite book at the moment? Romare Bearden: The Prevalence of Ritual
+- Favourite artist at the moment: Althea McNish
+- Favourite thing to do at the moment: Loading my new bookshelves with books, records and stuff!
+
+Sahar Mangal aka Drunken Destroyer
+- How to you want people to address you? Sahar, Torr, she/her
+- How are you feeling today? Hungry, ready for a challenge 
+- What course are you doing at UAL? Final year of Graphic Communication Design @ CSM [@s.torr_m](https://www.instagram.com/s.torr_m/)
+- Favourite song at the moment? [High by Adekunle Gold]
+- Favourite book at the moment? [Hitchhikers guide to the gallery, Douglas]
+- Favourite artist at the moment: Michael snow 
+- Favourite thing to do at the moment: Taking walks
+
+Jessica Renee Sammut aka Master Mercenary 
+
+- How to you want people to address you? Jess, she/her
+- How are you feeling today? Energised
+- What course are you doing at UAL? MA Narrative Environments
+- What is your Instagram? [@jyes.s](https://www.instagram.com/jyes.s/)
+- Favourite song at the moment? [Still Don't Know My Name by Labrinth]
+- Favourite book at the moment? [All About Love by Bell Hooks)
+- Favourite artist at the moment: CRi
+- Favourite thing to do at the moment: Recording sounds
