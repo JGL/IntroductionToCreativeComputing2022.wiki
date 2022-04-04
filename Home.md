@@ -180,3 +180,13 @@ Marie-Therese Heublein aka Vulgar Ninja
 - Favourite book at the moment? The Alchemist by Paulo Coelho
 - Favourite artist at the moment: Vivian Greven
 - Favourite thing to do at the moment: Taking naps and eating delicious food
+
+Zilan Zhao(Zella) aka Thunderous Commander
+- How to you want people to address you? [Zella (she/her)]
+- How are you feeling today? [Very very excited]
+- What course are you doing at UAL? [I am doing Illustration MA at Camberwell college of arts]
+- What is your Instagram? [@zillah605 (https://www.instagram.com/zillah605/?hl=zh-tw)]
+- Favourite song at the moment? [Whisky To Ramune by EGO-WRAPPIN' (https://www.youtube.com/watch?v=A16-bMGD2lc&list=OLAK5uy_mDeOGxnA9A4OzYTMkRSucezoHMkJlSH0A&index=6)]
+- Favourite book at the moment? [Garden-Yuichi Yokoyama]
+- Favourite artist at the moment[ Motohiro Hayakawa]
+- Favourite thing to do at the moment[ Drawing!!!& P5.js
