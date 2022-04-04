@@ -148,3 +148,14 @@ UMI SAKAI-STOUTE AKA x-cessive
 Architecture)
 - Favourite artist at the moment: Francis Kere (Architect)
 - Favourite thing to do at the moment: Enjoying the simple pleasures
+
+Hengheng Tan aka Pesty Killah 
+
+- How to you want people to address you? Tan, she/her 
+- How are you feeling today? Excited! 
+- What course are you doing at UAL? Final year of BA (Hons) Fashion Design Technology: Womenswear 
+- What is your Instagram? @henghengtan12 
+- Favourite song at the moment? Idioteque by Radiohead 
+- Favourite book at the moment? Theories of Personality by Duane P. Schultz and Sydney Ellen Schultz 
+- Favourite artist at the moment: Olafur Eliasson 
+- Favourite thing to do at the moment: Music and watching Yes, Prime Minister 
