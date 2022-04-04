@@ -190,3 +190,11 @@ Zilan Zhao(Zella) aka Thunderous Commander
 - Favourite book at the moment? [Garden-Yuichi Yokoyama]
 - Favourite artist at the moment[ Motohiro Hayakawa]
 - Favourite thing to do at the moment[ Drawing!!!& P5.js
+
+Atlana Aurora Fortunata Puntigam aka Insane Warrior (had to change from 'violent killah' which the generator spit out after I only put in my first name 😶‍🌫️ just found out my neighbors cat got euthanized and I gave her ham last night)
+- How to you want people to address you? Atlana (she/her) How are you feeling today? Super excited! (course) shocked (dead cat 😔 still processing) in pain (got my wisdom teeth pulled last week, painkillers are just about working) but EXCITED 
+- What course are you doing at UAL? Design Management and Cultures What is your Instagram? @atlanaurora (https://www.instagram.com/atlanaurora/) 
+- Favourite song at the moment? Nala Sinephro is one of the most insane composers, y'all gotta check her whole album out! absolute masterpiece https://open.spotify.com/album/5Svfamp6qQ2IfLVNVICpVm 
+- Favourite book at the moment? Invisible Women by Caroline Criado-Perez - Illuminating, Thinking Fast and Slow by Daniel Kahneman, my Bible 
+- Favourite artist at the moment: Fascinated by Zendaya
+- Favourite thing to do at the moment: Slowly starting to eat solid foods again since my wisdom teeth surgery last week and it feels absolutely amazing
