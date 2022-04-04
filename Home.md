@@ -159,3 +159,14 @@ Hengheng Tan aka Pesty Killah
 - Favourite book at the moment? Theories of Personality by Duane P. Schultz and Sydney Ellen Schultz 
 - Favourite artist at the moment: Olafur Eliasson 
 - Favourite thing to do at the moment: Music and watching Yes, Prime Minister 
+
+Eva Lea Irens aka Scratchin Menace
+
+- How to you want people to address you? Eva, she/her
+- How are you feeling today? Excited and slightly tired
+- What course are you doing at UAL? I'm in my second year of BA Illustration at Camberwell College of Arts
+- What is your Instagram? Personal: @_vooska_ , art account: @vooska_art
+- Favourite song at the moment? Duvet by bôa
+- Favourite book at the moment? "Master and Margarita" by Mikhail Bulgakov
+- Favourite artist at the moment: @awanqi -I absolutely love their use of colour and light in their pieces
+- Favourite thing to do at the moment: Working on art fundamentals and seeing myself improve bit by bit!:)
